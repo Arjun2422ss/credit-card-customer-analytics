@@ -91,7 +91,7 @@ The `ccdb` database uses a **1-to-Many relational join** via `Client_Num`.
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/credit-card-analytics.git
+git clone https://github.com/Arjun2422ss/credit-card-analytics.git
 cd credit-card-analytics
 ```
 
